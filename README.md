@@ -136,4 +136,4 @@ excluded from detection (`data/protocol/excluded.csv`).
 
 ## Citation
 
-If you use this code, please cite the paper (details to be added on publication).
+If you use this code, please cite the paper.
