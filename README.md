@@ -14,7 +14,6 @@ The repository contains:
 - **`detection/`** and **`analysis/`**: every script behind the paper's numbers, tables and figures.
 - **`PROTOCOL.md`**: the evaluation protocol, frozen on 9 December 2026 before the detection models were retrained.
 
-> **Corrections.** Earlier versions of this paper contained errors that were later found and fixed, including 20.4% duplicate leakage in cross-validation, different training seeds for the two GCN arms, and an extractor that could report a jump as resolved while missing a target. [CORRECTIONS.md](CORRECTIONS.md) lists every item and the script or test that checks it.
 
 ## CFG results reproduced by this repository (v4)
 
