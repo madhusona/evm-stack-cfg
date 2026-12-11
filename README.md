@@ -1,7 +1,6 @@
 # Stack-Aware CFG Recovery for EVM Bytecode and Its Effect on Vulnerability Detection
 
-Code and data for the paper by Madusudhanan B, R. Dhanalakshmi and G. Seetharaman
-(Indian Institute of Information Technology Tiruchirappalli), in revision for *Automated Software Engineering*.
+
 
 The repository contains:
 
