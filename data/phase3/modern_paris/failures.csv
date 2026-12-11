@@ -1,0 +1,10 @@
+id,mode,contract,reason
+m031,off,ReentrancyTransientMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m031,opt,ReentrancyTransientMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m031,ir,ReentrancyTransientMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m067,off,MyGovernor,"compile error: The ""mcopy"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m067,opt,MyGovernor,"compile error: The ""mcopy"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m067,ir,MyGovernor,"compile error: The ""mcopy"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m098,off,TransientSlotMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m098,opt,TransientSlotMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."
+m098,ir,TransientSlotMock,"compile error: The ""tload"" instruction is only available for Cancun-compatible VMs (you are currently compiling for ""paris"")."

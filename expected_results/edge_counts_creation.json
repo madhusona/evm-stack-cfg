@@ -1,0 +1,44 @@
+{
+ "results/cfg/creation_backward_L5": {
+  "jump": 13,
+  "cond_true": 335,
+  "cond_false": 2088,
+  "fallthrough": 247,
+  "terminal": 2930,
+  "contracts": 301,
+  "blocks": 6655,
+  "unresolved": 2829,
+  "jump_sites": 3177,
+  "contracts_with_unresolved": 278,
+  "site_states": {
+   "resolved": 348,
+   "partially_resolved": 0,
+   "unresolved": 2829,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 0,
+  "blocks_with_several_entry_heights": 0
+ },
+ "results/cfg/creation_stack": {
+  "jump": 0,
+  "cond_true": 301,
+  "cond_false": 2088,
+  "fallthrough": 247,
+  "terminal": 2930,
+  "contracts": 301,
+  "blocks": 6655,
+  "unresolved": 0,
+  "jump_sites": 3177,
+  "contracts_with_unresolved": 0,
+  "site_states": {
+   "resolved": 301,
+   "partially_resolved": 0,
+   "unresolved": 0,
+   "not_reached": 2876
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 0,
+  "blocks_with_several_entry_heights": 0
+ }
+}

@@ -1,0 +1,1623 @@
+{
+ "handbuilt": {
+  "backward": {
+   "programs_ok": 30,
+   "failed": [],
+   "programs_exact_on_static_sites": 13,
+   "static_precision_%": 100.0,
+   "static_recall_%": 52.1,
+   "edges_from_invalid_target_sites": 0,
+   "edges_from_unreachable_sites": 2,
+   "data_dependent_sites": {
+    "edges_emitted": 0,
+    "states": {
+     "unresolved": 2
+    }
+   }
+  },
+  "stack": {
+   "programs_ok": 30,
+   "failed": [],
+   "programs_exact_on_static_sites": 26,
+   "static_precision_%": 100.0,
+   "static_recall_%": 57.4,
+   "edges_from_invalid_target_sites": 0,
+   "edges_from_unreachable_sites": 0,
+   "data_dependent_sites": {
+    "edges_emitted": 0,
+    "states": {
+     "unresolved": 2
+    }
+   }
+  },
+  "stackset": {
+   "programs_ok": 30,
+   "failed": [],
+   "programs_exact_on_static_sites": 29,
+   "static_precision_%": 100.0,
+   "static_recall_%": 98.9,
+   "edges_from_invalid_target_sites": 0,
+   "edges_from_unreachable_sites": 0,
+   "data_dependent_sites": {
+    "edges_emitted": 0,
+    "states": {
+     "unresolved": 2
+    }
+   }
+  },
+  "ethersolve": {
+   "programs_ok": 28,
+   "failed": [
+    "p01:crash",
+    "p19:crash"
+   ],
+   "programs_exact_on_static_sites": 26,
+   "static_precision_%": 100.0,
+   "static_recall_%": 97.8,
+   "edges_from_invalid_target_sites": 1,
+   "edges_from_unreachable_sites": 0,
+   "data_dependent_sites": {
+    "edges_emitted": 0,
+    "states": {}
+   }
+  },
+  "evmlisa": {
+   "programs_ok": 30,
+   "failed": [],
+   "programs_exact_on_static_sites": 27,
+   "static_precision_%": 100.0,
+   "static_recall_%": 80.9,
+   "edges_from_invalid_target_sites": 1,
+   "edges_from_unreachable_sites": 1,
+   "data_dependent_sites": {
+    "edges_emitted": 0,
+    "states": {}
+   }
+  }
+ },
+ "legacy": {
+  "contracts": 273,
+  "reference_usable": 224,
+  "common_subset": 224,
+  "reference_excluded": {
+   "cap": 49
+  },
+  "tools": {
+   "backward": {
+    "status": {
+     "ok": 273
+    },
+    "reference_all_ok": {
+     "contracts": 224,
+     "emitted": 1779,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 81.6,
+     "contracts_with_missed_edge": 224
+    },
+    "reference_common": {
+     "contracts": 224,
+     "emitted": 1779,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 81.6,
+     "contracts_with_missed_edge": 224
+    },
+    "dynamic_all_ok": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 83.8,
+     "contracts_missing_an_observed_edge": 241
+    },
+    "dynamic_common": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 83.8,
+     "contracts_missing_an_observed_edge": 241
+    },
+    "jump_site_states": {
+     "resolved": 2358,
+     "unresolved": 485
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.062,
+    "max_rss_mb_median": 15.6,
+    "max_rss_mb_p95": 16.1
+   },
+   "stack": {
+    "status": {
+     "ok": 273
+    },
+    "reference_all_ok": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "reference_common": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "dynamic_all_ok": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "dynamic_common": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "jump_site_states": {
+     "resolved": 2843
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.063,
+    "max_rss_mb_median": 16.1,
+    "max_rss_mb_p95": 16.2
+   },
+   "stackset": {
+    "status": {
+     "ok": 273
+    },
+    "reference_all_ok": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "reference_common": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "dynamic_all_ok": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "dynamic_common": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "jump_site_states": {
+     "resolved": 2843
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.062,
+    "max_rss_mb_median": 16.4,
+    "max_rss_mb_p95": 16.4
+   },
+   "ethersolve": {
+    "status": {
+     "ok": 273
+    },
+    "reference_all_ok": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "reference_common": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "dynamic_all_ok": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "dynamic_common": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.243,
+    "seconds_p95": 0.302,
+    "max_rss_mb_median": 62.9,
+    "max_rss_mb_p95": 67.5
+   },
+   "evmlisa": {
+    "status": {
+     "ok": 273
+    },
+    "reference_all_ok": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "reference_common": {
+     "contracts": 224,
+     "emitted": 2179,
+     "reference_edges": 2179,
+     "precision_%": 100.0,
+     "recall_%": 100.0,
+     "contracts_with_missed_edge": 0
+    },
+    "dynamic_all_ok": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "dynamic_common": {
+     "contracts": 273,
+     "observed_edges": 2339,
+     "coverage_%": 100.0,
+     "contracts_missing_an_observed_edge": 0
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.887,
+    "seconds_p95": 1.109,
+    "max_rss_mb_median": 131.7,
+    "max_rss_mb_p95": 142.7
+   }
+  }
+ },
+ "modern_off": {
+  "contracts": 100,
+  "reference_usable": 62,
+  "common_subset": 62,
+  "reference_excluded": {
+   "cap": 33,
+   "top_target": 5
+  },
+  "tools": {
+   "backward": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 5322,
+     "reference_edges": 8496,
+     "precision_%": 99.7,
+     "recall_%": 62.4,
+     "contracts_with_missed_edge": 62
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 5322,
+     "reference_edges": 8496,
+     "precision_%": 99.7,
+     "recall_%": 62.4,
+     "contracts_with_missed_edge": 62
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 62.8,
+     "contracts_missing_an_observed_edge": 96
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 62.8,
+     "contracts_missing_an_observed_edge": 96
+    },
+    "jump_site_states": {
+     "resolved": 16167,
+     "unresolved": 5633
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.141,
+    "max_rss_mb_median": 25.4,
+    "max_rss_mb_p95": 35.0
+   },
+   "stack": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 4685,
+     "reference_edges": 8496,
+     "precision_%": 100.0,
+     "recall_%": 55.1,
+     "contracts_with_missed_edge": 48
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 4685,
+     "reference_edges": 8496,
+     "precision_%": 100.0,
+     "recall_%": 55.1,
+     "contracts_with_missed_edge": 48
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 62.5,
+     "contracts_missing_an_observed_edge": 70
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 62.5,
+     "contracts_missing_an_observed_edge": 70
+    },
+    "jump_site_states": {
+     "resolved": 11561,
+     "not_reached": 9922,
+     "partially_resolved": 287,
+     "unresolved": 30
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.161,
+    "max_rss_mb_median": 35.0,
+    "max_rss_mb_p95": 35.0
+   },
+   "stackset": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 8757,
+     "reference_edges": 8496,
+     "precision_%": 91.9,
+     "recall_%": 94.7,
+     "contracts_with_missed_edge": 23
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 8757,
+     "reference_edges": 8496,
+     "precision_%": 91.9,
+     "recall_%": 94.7,
+     "contracts_with_missed_edge": 23
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 96.7,
+     "contracts_missing_an_observed_edge": 36
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 96.7,
+     "contracts_missing_an_observed_edge": 36
+    },
+    "jump_site_states": {
+     "resolved": 19330,
+     "not_reached": 1998,
+     "unresolved": 60,
+     "partially_resolved": 412
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.202,
+    "max_rss_mb_median": 35.0,
+    "max_rss_mb_p95": 35.9
+   },
+   "stackset_k4": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 8356,
+     "reference_edges": 8496,
+     "precision_%": 94.2,
+     "recall_%": 92.6,
+     "contracts_with_missed_edge": 23
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 8356,
+     "reference_edges": 8496,
+     "precision_%": 94.2,
+     "recall_%": 92.6,
+     "contracts_with_missed_edge": 23
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 92.5,
+     "contracts_missing_an_observed_edge": 39
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 92.5,
+     "contracts_missing_an_observed_edge": 39
+    },
+    "jump_site_states": {
+     "resolved": 18794,
+     "not_reached": 2523,
+     "unresolved": 74,
+     "partially_resolved": 409
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.162,
+    "max_rss_mb_median": 25.6,
+    "max_rss_mb_p95": 35.2
+   },
+   "stackset_k64": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 8757,
+     "reference_edges": 8496,
+     "precision_%": 91.9,
+     "recall_%": 94.7,
+     "contracts_with_missed_edge": 23
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 8757,
+     "reference_edges": 8496,
+     "precision_%": 91.9,
+     "recall_%": 94.7,
+     "contracts_with_missed_edge": 23
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 96.7,
+     "contracts_missing_an_observed_edge": 36
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 96.7,
+     "contracts_missing_an_observed_edge": 36
+    },
+    "jump_site_states": {
+     "resolved": 19332,
+     "not_reached": 1998,
+     "unresolved": 60,
+     "partially_resolved": 410
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.202,
+    "max_rss_mb_median": 25.2,
+    "max_rss_mb_p95": 35.1
+   },
+   "ethersolve": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 564,
+     "reference_edges": 8496,
+     "precision_%": 100.0,
+     "recall_%": 6.6,
+     "contracts_with_missed_edge": 62
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 564,
+     "reference_edges": 8496,
+     "precision_%": 100.0,
+     "recall_%": 6.6,
+     "contracts_with_missed_edge": 62
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 9.4,
+     "contracts_missing_an_observed_edge": 100
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 9.4,
+     "contracts_missing_an_observed_edge": 100
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.282,
+    "seconds_p95": 0.343,
+    "max_rss_mb_median": 68.4,
+    "max_rss_mb_p95": 90.6
+   },
+   "evmlisa": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 7467,
+     "reference_edges": 8496,
+     "precision_%": 95.4,
+     "recall_%": 83.8,
+     "contracts_with_missed_edge": 36
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 7467,
+     "reference_edges": 8496,
+     "precision_%": 95.4,
+     "recall_%": 83.8,
+     "contracts_with_missed_edge": 36
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 85.8,
+     "contracts_missing_an_observed_edge": 55
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 14380,
+     "coverage_%": 85.8,
+     "contracts_missing_an_observed_edge": 55
+    },
+    "jump_site_states": {},
+    "seconds_median": 1.373,
+    "seconds_p95": 4.798,
+    "max_rss_mb_median": 269.7,
+    "max_rss_mb_p95": 333.1
+   }
+  }
+ },
+ "modern_opt": {
+  "contracts": 100,
+  "reference_usable": 62,
+  "common_subset": 62,
+  "reference_excluded": {
+   "cap": 33,
+   "top_target": 5
+  },
+  "tools": {
+   "backward": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 2906,
+     "reference_edges": 4023,
+     "precision_%": 99.9,
+     "recall_%": 72.2,
+     "contracts_with_missed_edge": 62
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 2906,
+     "reference_edges": 4023,
+     "precision_%": 99.9,
+     "recall_%": 72.2,
+     "contracts_with_missed_edge": 62
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 73.5,
+     "contracts_missing_an_observed_edge": 91
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 73.5,
+     "contracts_missing_an_observed_edge": 91
+    },
+    "jump_site_states": {
+     "resolved": 9272,
+     "unresolved": 1840
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.102,
+    "max_rss_mb_median": 21.1,
+    "max_rss_mb_p95": 27.0
+   },
+   "stack": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 2405,
+     "reference_edges": 4023,
+     "precision_%": 100.0,
+     "recall_%": 59.8,
+     "contracts_with_missed_edge": 39
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 2405,
+     "reference_edges": 4023,
+     "precision_%": 100.0,
+     "recall_%": 59.8,
+     "contracts_with_missed_edge": 39
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 67.8,
+     "contracts_missing_an_observed_edge": 62
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 67.8,
+     "contracts_missing_an_observed_edge": 62
+    },
+    "jump_site_states": {
+     "resolved": 6578,
+     "not_reached": 4373,
+     "partially_resolved": 142,
+     "unresolved": 19
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.102,
+    "max_rss_mb_median": 27.0,
+    "max_rss_mb_p95": 27.1
+   },
+   "stackset": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 4187,
+     "reference_edges": 4023,
+     "precision_%": 94.7,
+     "recall_%": 98.5,
+     "contracts_with_missed_edge": 5
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 4187,
+     "reference_edges": 4023,
+     "precision_%": 94.7,
+     "recall_%": 98.5,
+     "contracts_with_missed_edge": 5
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 99.2,
+     "contracts_missing_an_observed_edge": 6
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 99.2,
+     "contracts_missing_an_observed_edge": 6
+    },
+    "jump_site_states": {
+     "resolved": 10619,
+     "not_reached": 296,
+     "unresolved": 15,
+     "partially_resolved": 182
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.141,
+    "max_rss_mb_median": 27.1,
+    "max_rss_mb_p95": 29.6
+   },
+   "stackset_k4": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 3943,
+     "reference_edges": 4023,
+     "precision_%": 96.3,
+     "recall_%": 94.4,
+     "contracts_with_missed_edge": 8
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 3943,
+     "reference_edges": 4023,
+     "precision_%": 96.3,
+     "recall_%": 94.4,
+     "contracts_with_missed_edge": 8
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 94.6,
+     "contracts_missing_an_observed_edge": 20
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 94.6,
+     "contracts_missing_an_observed_edge": 20
+    },
+    "jump_site_states": {
+     "resolved": 10129,
+     "not_reached": 773,
+     "unresolved": 27,
+     "partially_resolved": 183
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.121,
+    "max_rss_mb_median": 20.9,
+    "max_rss_mb_p95": 26.9
+   },
+   "stackset_k64": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 4187,
+     "reference_edges": 4023,
+     "precision_%": 94.7,
+     "recall_%": 98.5,
+     "contracts_with_missed_edge": 5
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 4187,
+     "reference_edges": 4023,
+     "precision_%": 94.7,
+     "recall_%": 98.5,
+     "contracts_with_missed_edge": 5
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 99.2,
+     "contracts_missing_an_observed_edge": 6
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 99.2,
+     "contracts_missing_an_observed_edge": 6
+    },
+    "jump_site_states": {
+     "resolved": 10619,
+     "not_reached": 296,
+     "unresolved": 15,
+     "partially_resolved": 182
+    },
+    "seconds_median": 0.062,
+    "seconds_p95": 0.182,
+    "max_rss_mb_median": 21.1,
+    "max_rss_mb_p95": 27.5
+   },
+   "ethersolve": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 528,
+     "reference_edges": 4023,
+     "precision_%": 100.0,
+     "recall_%": 13.1,
+     "contracts_with_missed_edge": 62
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 528,
+     "reference_edges": 4023,
+     "precision_%": 100.0,
+     "recall_%": 13.1,
+     "contracts_with_missed_edge": 62
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 17.6,
+     "contracts_missing_an_observed_edge": 100
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 17.6,
+     "contracts_missing_an_observed_edge": 100
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.244,
+    "seconds_p95": 0.303,
+    "max_rss_mb_median": 68.4,
+    "max_rss_mb_p95": 93.0
+   },
+   "evmlisa": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 62,
+     "emitted": 3775,
+     "reference_edges": 4023,
+     "precision_%": 96.3,
+     "recall_%": 90.4,
+     "contracts_with_missed_edge": 30
+    },
+    "reference_common": {
+     "contracts": 62,
+     "emitted": 3775,
+     "reference_edges": 4023,
+     "precision_%": 96.3,
+     "recall_%": 90.4,
+     "contracts_with_missed_edge": 30
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 91.1,
+     "contracts_missing_an_observed_edge": 43
+    },
+    "dynamic_common": {
+     "contracts": 100,
+     "observed_edges": 7317,
+     "coverage_%": 91.1,
+     "contracts_missing_an_observed_edge": 43
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.968,
+    "seconds_p95": 2.259,
+    "max_rss_mb_median": 210.0,
+    "max_rss_mb_p95": 281.8
+   }
+  }
+ },
+ "modern_ir": {
+  "contracts": 100,
+  "reference_usable": 53,
+  "common_subset": 17,
+  "reference_excluded": {
+   "cap": 47
+  },
+  "tools": {
+   "backward": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 1811,
+     "reference_edges": 2135,
+     "precision_%": 100.0,
+     "recall_%": 84.8,
+     "contracts_with_missed_edge": 33
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 612,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 83.0,
+     "contracts_with_missed_edge": 12
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 81.2,
+     "contracts_missing_an_observed_edge": 68
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 78.6,
+     "contracts_missing_an_observed_edge": 31
+    },
+    "jump_site_states": {
+     "resolved": 9013,
+     "unresolved": 1042
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.101,
+    "max_rss_mb_median": 20.2,
+    "max_rss_mb_p95": 25.5
+   },
+   "stack": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 1888,
+     "reference_edges": 2135,
+     "precision_%": 100.0,
+     "recall_%": 88.4,
+     "contracts_with_missed_edge": 19
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 621,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 84.3,
+     "contracts_with_missed_edge": 6
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 82.7,
+     "contracts_missing_an_observed_edge": 44
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 80.3,
+     "contracts_missing_an_observed_edge": 21
+    },
+    "jump_site_states": {
+     "resolved": 7439,
+     "not_reached": 2448,
+     "partially_resolved": 167,
+     "unresolved": 1
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.101,
+    "max_rss_mb_median": 25.0,
+    "max_rss_mb_p95": 25.6
+   },
+   "stackset": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 2115,
+     "reference_edges": 2135,
+     "precision_%": 100.0,
+     "recall_%": 99.1,
+     "contracts_with_missed_edge": 6
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 721,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 97.8,
+     "contracts_with_missed_edge": 3
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 98.4,
+     "contracts_missing_an_observed_edge": 9
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 97.4,
+     "contracts_missing_an_observed_edge": 9
+    },
+    "jump_site_states": {
+     "resolved": 9281,
+     "not_reached": 584,
+     "partially_resolved": 167,
+     "unresolved": 23
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.121,
+    "max_rss_mb_median": 25.6,
+    "max_rss_mb_p95": 25.8
+   },
+   "stackset_k4": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 2115,
+     "reference_edges": 2135,
+     "precision_%": 100.0,
+     "recall_%": 99.1,
+     "contracts_with_missed_edge": 6
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 721,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 97.8,
+     "contracts_with_missed_edge": 3
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 96.8,
+     "contracts_missing_an_observed_edge": 10
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 95.4,
+     "contracts_missing_an_observed_edge": 9
+    },
+    "jump_site_states": {
+     "resolved": 9031,
+     "not_reached": 840,
+     "partially_resolved": 163,
+     "unresolved": 21
+    },
+    "seconds_median": 0.061,
+    "seconds_p95": 0.121,
+    "max_rss_mb_median": 20.2,
+    "max_rss_mb_p95": 25.8
+   },
+   "stackset_k64": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 2115,
+     "reference_edges": 2135,
+     "precision_%": 100.0,
+     "recall_%": 99.1,
+     "contracts_with_missed_edge": 6
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 721,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 97.8,
+     "contracts_with_missed_edge": 3
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 98.4,
+     "contracts_missing_an_observed_edge": 9
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 97.4,
+     "contracts_missing_an_observed_edge": 9
+    },
+    "jump_site_states": {
+     "resolved": 9281,
+     "not_reached": 584,
+     "partially_resolved": 167,
+     "unresolved": 23
+    },
+    "seconds_median": 0.062,
+    "seconds_p95": 0.142,
+    "max_rss_mb_median": 20.0,
+    "max_rss_mb_p95": 26.1
+   },
+   "ethersolve": {
+    "status": {
+     "rejected": 58,
+     "ok": 42
+    },
+    "reference_all_ok": {
+     "contracts": 17,
+     "emitted": 21,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 2.8,
+     "contracts_with_missed_edge": 17
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 21,
+     "reference_edges": 737,
+     "precision_%": 100.0,
+     "recall_%": 2.8,
+     "contracts_with_missed_edge": 17
+    },
+    "dynamic_all_ok": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 10.7,
+     "contracts_missing_an_observed_edge": 41
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 10.7,
+     "contracts_missing_an_observed_edge": 41
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.223,
+    "seconds_p95": 0.303,
+    "max_rss_mb_median": 65.3,
+    "max_rss_mb_p95": 78.8
+   },
+   "evmlisa": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 53,
+     "emitted": 2071,
+     "reference_edges": 2135,
+     "precision_%": 99.5,
+     "recall_%": 96.5,
+     "contracts_with_missed_edge": 16
+    },
+    "reference_common": {
+     "contracts": 17,
+     "emitted": 705,
+     "reference_edges": 737,
+     "precision_%": 98.7,
+     "recall_%": 94.4,
+     "contracts_with_missed_edge": 6
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 5517,
+     "coverage_%": 94.4,
+     "contracts_missing_an_observed_edge": 36
+    },
+    "dynamic_common": {
+     "contracts": 42,
+     "observed_edges": 3291,
+     "coverage_%": 92.2,
+     "contracts_missing_an_observed_edge": 21
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.905,
+    "seconds_p95": 2.32,
+    "max_rss_mb_median": 191.4,
+    "max_rss_mb_p95": 286.7
+   }
+  }
+ },
+ "deployed": {
+  "contracts": 100,
+  "reference_usable": 32,
+  "common_subset": 28,
+  "reference_excluded": {
+   "cap": 68
+  },
+  "tools": {
+   "backward": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 5003,
+     "reference_edges": 7580,
+     "precision_%": 100.0,
+     "recall_%": 66.0,
+     "contracts_with_missed_edge": 32
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 4429,
+     "reference_edges": 6901,
+     "precision_%": 100.0,
+     "recall_%": 64.2,
+     "contracts_with_missed_edge": 28
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 75.9,
+     "contracts_missing_an_observed_edge": 94
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 71.8,
+     "contracts_missing_an_observed_edge": 58
+    },
+    "jump_site_states": {
+     "resolved": 26781,
+     "unresolved": 4262
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.162,
+    "max_rss_mb_median": 31.9,
+    "max_rss_mb_p95": 45.6
+   },
+   "stack": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 3159,
+     "reference_edges": 7580,
+     "precision_%": 100.0,
+     "recall_%": 41.7,
+     "contracts_with_missed_edge": 25
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 2713,
+     "reference_edges": 6901,
+     "precision_%": 100.0,
+     "recall_%": 39.3,
+     "contracts_with_missed_edge": 22
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 72.5,
+     "contracts_missing_an_observed_edge": 82
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 68.4,
+     "contracts_missing_an_observed_edge": 49
+    },
+    "jump_site_states": {
+     "resolved": 15295,
+     "not_reached": 15394,
+     "partially_resolved": 319,
+     "unresolved": 35
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.182,
+    "max_rss_mb_median": 36.3,
+    "max_rss_mb_p95": 44.4
+   },
+   "stackset": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 5545,
+     "reference_edges": 7580,
+     "precision_%": 91.5,
+     "recall_%": 66.9,
+     "contracts_with_missed_edge": 15
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 4971,
+     "reference_edges": 6901,
+     "precision_%": 90.6,
+     "recall_%": 65.3,
+     "contracts_with_missed_edge": 13
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 97.4,
+     "contracts_missing_an_observed_edge": 24
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 96.8,
+     "contracts_missing_an_observed_edge": 19
+    },
+    "jump_site_states": {
+     "resolved": 24524,
+     "not_reached": 5926,
+     "partially_resolved": 506,
+     "unresolved": 87
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.242,
+    "max_rss_mb_median": 39.1,
+    "max_rss_mb_p95": 45.0
+   },
+   "stackset_k4": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 5193,
+     "reference_edges": 7580,
+     "precision_%": 94.6,
+     "recall_%": 64.8,
+     "contracts_with_missed_edge": 16
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 4619,
+     "reference_edges": 6901,
+     "precision_%": 94.1,
+     "recall_%": 63.0,
+     "contracts_with_missed_edge": 14
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 93.5,
+     "contracts_missing_an_observed_edge": 35
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 92.1,
+     "contracts_missing_an_observed_edge": 30
+    },
+    "jump_site_states": {
+     "resolved": 23172,
+     "not_reached": 7308,
+     "partially_resolved": 487,
+     "unresolved": 76
+    },
+    "seconds_median": 0.081,
+    "seconds_p95": 0.222,
+    "max_rss_mb_median": 31.6,
+    "max_rss_mb_p95": 44.5
+   },
+   "stackset_k64": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 5545,
+     "reference_edges": 7580,
+     "precision_%": 91.5,
+     "recall_%": 66.9,
+     "contracts_with_missed_edge": 15
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 4971,
+     "reference_edges": 6901,
+     "precision_%": 90.6,
+     "recall_%": 65.3,
+     "contracts_with_missed_edge": 13
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 97.5,
+     "contracts_missing_an_observed_edge": 23
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 96.8,
+     "contracts_missing_an_observed_edge": 19
+    },
+    "jump_site_states": {
+     "resolved": 24532,
+     "not_reached": 5918,
+     "partially_resolved": 506,
+     "unresolved": 87
+    },
+    "seconds_median": 0.082,
+    "seconds_p95": 0.283,
+    "max_rss_mb_median": 31.8,
+    "max_rss_mb_p95": 44.8
+   },
+   "ethersolve": {
+    "status": {
+     "ok": 61,
+     "rejected": 39
+    },
+    "reference_all_ok": {
+     "contracts": 28,
+     "emitted": 663,
+     "reference_edges": 6901,
+     "precision_%": 100.0,
+     "recall_%": 9.6,
+     "contracts_with_missed_edge": 28
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 663,
+     "reference_edges": 6901,
+     "precision_%": 100.0,
+     "recall_%": 9.6,
+     "contracts_with_missed_edge": 28
+    },
+    "dynamic_all_ok": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 29.1,
+     "contracts_missing_an_observed_edge": 53
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 29.1,
+     "contracts_missing_an_observed_edge": 53
+    },
+    "jump_site_states": {},
+    "seconds_median": 0.263,
+    "seconds_p95": 0.363,
+    "max_rss_mb_median": 72.6,
+    "max_rss_mb_p95": 95.7
+   },
+   "evmlisa": {
+    "status": {
+     "ok": 100
+    },
+    "reference_all_ok": {
+     "contracts": 32,
+     "emitted": 6084,
+     "reference_edges": 7580,
+     "precision_%": 96.6,
+     "recall_%": 77.5,
+     "contracts_with_missed_edge": 25
+    },
+    "reference_common": {
+     "contracts": 28,
+     "emitted": 5460,
+     "reference_edges": 6901,
+     "precision_%": 96.2,
+     "recall_%": 76.1,
+     "contracts_with_missed_edge": 23
+    },
+    "dynamic_all_ok": {
+     "contracts": 100,
+     "observed_edges": 12560,
+     "coverage_%": 91.2,
+     "contracts_missing_an_observed_edge": 76
+    },
+    "dynamic_common": {
+     "contracts": 61,
+     "observed_edges": 8807,
+     "coverage_%": 89.3,
+     "contracts_missing_an_observed_edge": 46
+    },
+    "jump_site_states": {},
+    "seconds_median": 1.329,
+    "seconds_p95": 8.166,
+    "max_rss_mb_median": 271.2,
+    "max_rss_mb_p95": 340.5
+   }
+  }
+ },
+ "diagnostic_O1": {
+  "legacy": {
+   "with": {
+    "contracts": 0,
+    "observed_edges": 0,
+    "coverage_%": {
+     "backward": null,
+     "stack": null,
+     "stackset": null,
+     "ethersolve": null,
+     "evmlisa": null
+    }
+   },
+   "without": {
+    "contracts": 273,
+    "observed_edges": 2339,
+    "coverage_%": {
+     "backward": 83.8,
+     "stack": 100.0,
+     "stackset": 100.0,
+     "ethersolve": 100.0,
+     "evmlisa": 100.0
+    }
+   }
+  },
+  "modern_off": {
+   "with": {
+    "contracts": 100,
+    "observed_edges": 14380,
+    "coverage_%": {
+     "backward": 62.8,
+     "stack": 62.5,
+     "stackset": 96.7,
+     "stackset_k4": 92.5,
+     "stackset_k64": 96.7,
+     "ethersolve": 9.4,
+     "evmlisa": 85.8
+    }
+   },
+   "without": {
+    "contracts": 0,
+    "observed_edges": 0,
+    "coverage_%": {
+     "backward": null,
+     "stack": null,
+     "stackset": null,
+     "stackset_k4": null,
+     "stackset_k64": null,
+     "ethersolve": null,
+     "evmlisa": null
+    }
+   }
+  },
+  "modern_opt": {
+   "with": {
+    "contracts": 100,
+    "observed_edges": 7317,
+    "coverage_%": {
+     "backward": 73.5,
+     "stack": 67.8,
+     "stackset": 99.2,
+     "stackset_k4": 94.6,
+     "stackset_k64": 99.2,
+     "ethersolve": 17.6,
+     "evmlisa": 91.1
+    }
+   },
+   "without": {
+    "contracts": 0,
+    "observed_edges": 0,
+    "coverage_%": {
+     "backward": null,
+     "stack": null,
+     "stackset": null,
+     "stackset_k4": null,
+     "stackset_k64": null,
+     "ethersolve": null,
+     "evmlisa": null
+    }
+   }
+  },
+  "modern_ir": {
+   "with": {
+    "contracts": 42,
+    "observed_edges": 3291,
+    "coverage_%": {
+     "backward": 78.6,
+     "stack": 80.3,
+     "stackset": 97.4,
+     "stackset_k4": 95.4,
+     "stackset_k64": 97.4,
+     "ethersolve": 10.7,
+     "evmlisa": 92.2
+    }
+   },
+   "without": {
+    "contracts": 0,
+    "observed_edges": 0,
+    "coverage_%": {
+     "backward": null,
+     "stack": null,
+     "stackset": null,
+     "stackset_k4": null,
+     "stackset_k64": null,
+     "ethersolve": null,
+     "evmlisa": null
+    }
+   }
+  },
+  "deployed": {
+   "with": {
+    "contracts": 56,
+    "observed_edges": 8136,
+    "coverage_%": {
+     "backward": 71.7,
+     "stack": 68.2,
+     "stackset": 96.7,
+     "stackset_k4": 91.7,
+     "stackset_k64": 96.7,
+     "ethersolve": 23.2,
+     "evmlisa": 89.1
+    }
+   },
+   "without": {
+    "contracts": 5,
+    "observed_edges": 671,
+    "coverage_%": {
+     "backward": 72.7,
+     "stack": 69.7,
+     "stackset": 98.1,
+     "stackset_k4": 96.7,
+     "stackset_k64": 98.1,
+     "ethersolve": 100.0,
+     "evmlisa": 91.8
+    }
+   }
+  }
+ }
+}

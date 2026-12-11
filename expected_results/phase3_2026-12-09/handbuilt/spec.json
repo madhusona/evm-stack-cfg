@@ -1,0 +1,811 @@
+[
+ {
+  "id": "p01",
+  "title": "target pushed in the jump's block",
+  "edges": [
+   [
+    7,
+    9
+   ]
+  ],
+  "sites": {
+   "7": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p02",
+  "title": "dispatcher JUMPI on the function selector",
+  "edges": [
+   [
+    20,
+    32
+   ],
+   [
+    30,
+    34
+   ]
+  ],
+  "sites": {
+   "20": "static",
+   "30": "static"
+  },
+  "inputs": [
+   "11111111",
+   "22222222",
+   "33333333",
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p03",
+  "title": "single internal call and return",
+  "edges": [
+   [
+    9,
+    12
+   ],
+   [
+    13,
+    10
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "13": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p04",
+  "title": "return address pushed in a block that falls through into the call block",
+  "edges": [
+   [
+    13,
+    16
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "sites": {
+   "13": "static",
+   "17": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p05",
+  "title": "nested calls, depth 2",
+  "edges": [
+   [
+    9,
+    12
+   ],
+   [
+    17,
+    20
+   ],
+   [
+    19,
+    10
+   ],
+   [
+    21,
+    18
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "17": "static",
+   "21": "static",
+   "19": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p06",
+  "title": "nested calls, depth 3",
+  "edges": [
+   [
+    9,
+    12
+   ],
+   [
+    17,
+    20
+   ],
+   [
+    19,
+    10
+   ],
+   [
+    25,
+    28
+   ],
+   [
+    27,
+    18
+   ],
+   [
+    29,
+    26
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "17": "static",
+   "25": "static",
+   "29": "static",
+   "27": "static",
+   "19": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p07",
+  "title": "helper shared by 2 callers at the same stack height",
+  "edges": [
+   [
+    9,
+    18
+   ],
+   [
+    15,
+    18
+   ],
+   [
+    19,
+    10
+   ],
+   [
+    19,
+    16
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "15": "static",
+   "19": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p08",
+  "title": "helper shared by 3 callers at the same stack height",
+  "edges": [
+   [
+    9,
+    24
+   ],
+   [
+    15,
+    24
+   ],
+   [
+    21,
+    24
+   ],
+   [
+    25,
+    10
+   ],
+   [
+    25,
+    16
+   ],
+   [
+    25,
+    22
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "15": "static",
+   "21": "static",
+   "25": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p09",
+  "title": "helper shared by 4 callers at the same stack height",
+  "edges": [
+   [
+    9,
+    30
+   ],
+   [
+    15,
+    30
+   ],
+   [
+    21,
+    30
+   ],
+   [
+    27,
+    30
+   ],
+   [
+    31,
+    10
+   ],
+   [
+    31,
+    16
+   ],
+   [
+    31,
+    22
+   ],
+   [
+    31,
+    28
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "15": "static",
+   "21": "static",
+   "27": "static",
+   "31": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p10",
+  "title": "helper called at stack heights 0 and 1",
+  "edges": [
+   [
+    9,
+    21
+   ],
+   [
+    17,
+    21
+   ],
+   [
+    22,
+    10
+   ],
+   [
+    22,
+    18
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "17": "static",
+   "22": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p11",
+  "title": "helper called at stack heights 0, 1 and 2",
+  "edges": [
+   [
+    9,
+    30
+   ],
+   [
+    17,
+    30
+   ],
+   [
+    25,
+    30
+   ],
+   [
+    31,
+    10
+   ],
+   [
+    31,
+    18
+   ],
+   [
+    31,
+    26
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "17": "static",
+   "25": "static",
+   "31": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p12",
+  "title": "helper shared by 17 callers (above the StackSet bound k = 16)",
+  "edges": [
+   [
+    9,
+    108
+   ],
+   [
+    15,
+    108
+   ],
+   [
+    21,
+    108
+   ],
+   [
+    27,
+    108
+   ],
+   [
+    33,
+    108
+   ],
+   [
+    39,
+    108
+   ],
+   [
+    45,
+    108
+   ],
+   [
+    51,
+    108
+   ],
+   [
+    57,
+    108
+   ],
+   [
+    63,
+    108
+   ],
+   [
+    69,
+    108
+   ],
+   [
+    75,
+    108
+   ],
+   [
+    81,
+    108
+   ],
+   [
+    87,
+    108
+   ],
+   [
+    93,
+    108
+   ],
+   [
+    99,
+    108
+   ],
+   [
+    105,
+    108
+   ],
+   [
+    109,
+    10
+   ],
+   [
+    109,
+    16
+   ],
+   [
+    109,
+    22
+   ],
+   [
+    109,
+    28
+   ],
+   [
+    109,
+    34
+   ],
+   [
+    109,
+    40
+   ],
+   [
+    109,
+    46
+   ],
+   [
+    109,
+    52
+   ],
+   [
+    109,
+    58
+   ],
+   [
+    109,
+    64
+   ],
+   [
+    109,
+    70
+   ],
+   [
+    109,
+    76
+   ],
+   [
+    109,
+    82
+   ],
+   [
+    109,
+    88
+   ],
+   [
+    109,
+    94
+   ],
+   [
+    109,
+    100
+   ],
+   [
+    109,
+    106
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "15": "static",
+   "21": "static",
+   "27": "static",
+   "33": "static",
+   "39": "static",
+   "45": "static",
+   "51": "static",
+   "57": "static",
+   "63": "static",
+   "69": "static",
+   "75": "static",
+   "81": "static",
+   "87": "static",
+   "93": "static",
+   "99": "static",
+   "105": "static",
+   "109": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p13",
+  "title": "loop with a counter",
+  "edges": [
+   [
+    15,
+    7
+   ]
+  ],
+  "sites": {
+   "15": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p14",
+  "title": "loop inside a called routine, with the return address below the counter",
+  "edges": [
+   [
+    9,
+    12
+   ],
+   [
+    23,
+    15
+   ],
+   [
+    25,
+    10
+   ]
+  ],
+  "sites": {
+   "9": "static",
+   "23": "static",
+   "25": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p15",
+  "title": "continuation address pushed before a loop",
+  "edges": [
+   [
+    17,
+    9
+   ],
+   [
+    19,
+    20
+   ]
+  ],
+  "sites": {
+   "17": "static",
+   "19": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p16",
+  "title": "return address copied by DUP16",
+  "edges": [
+   [
+    38,
+    39
+   ]
+  ],
+  "sites": {
+   "38": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p17",
+  "title": "return address brought to the top by SWAP16",
+  "edges": [
+   [
+    40,
+    41
+   ]
+  ],
+  "sites": {
+   "40": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p18",
+  "title": "target computed by ADD of constants",
+  "edges": [
+   [
+    10,
+    12
+   ]
+  ],
+  "sites": {
+   "10": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p19",
+  "title": "target computed by AND with a mask",
+  "edges": [
+   [
+    11,
+    13
+   ]
+  ],
+  "sites": {
+   "11": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p20",
+  "title": "target read from call data",
+  "edges": [],
+  "sites": {
+   "8": "data_dependent"
+  },
+  "inputs": [
+   "0000000000000000000000000000000000000000000000000000000000000009",
+   "000000000000000000000000000000000000000000000000000000000000000b"
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p21",
+  "title": "target read from storage",
+  "edges": [],
+  "sites": {
+   "8": "data_dependent"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p22",
+  "title": "JUMPI whose condition is the constant 0",
+  "edges": [
+   [
+    9,
+    11
+   ]
+  ],
+  "sites": {
+   "9": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p23",
+  "title": "constant target that is not a JUMPDEST",
+  "edges": [],
+  "sites": {
+   "7": "invalid"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p24",
+  "title": "target inside PUSH data",
+  "edges": [],
+  "sites": {
+   "7": "invalid"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p25",
+  "title": "stack underflow before the jump",
+  "edges": [],
+  "sites": {
+   "8": "unreachable"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p26",
+  "title": "loop that grows the stack until it overflows",
+  "edges": [
+   [
+    10,
+    5
+   ]
+  ],
+  "sites": {
+   "10": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p27",
+  "title": "PUSH truncated by the end of the code",
+  "edges": [
+   [
+    7,
+    8
+   ]
+  ],
+  "sites": {
+   "7": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p28",
+  "title": "solc metadata record whose hash bytes decode as JUMP",
+  "edges": [
+   [
+    7,
+    8
+   ]
+  ],
+  "sites": {
+   "7": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": true
+ },
+ {
+  "id": "p29",
+  "title": "PUSH0 in the target computation (Shanghai)",
+  "edges": [
+   [
+    9,
+    11
+   ]
+  ],
+  "sites": {
+   "9": "static"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ },
+ {
+  "id": "p30",
+  "title": "unreachable block ending in JUMP",
+  "edges": [],
+  "sites": {
+   "9": "unreachable"
+  },
+  "inputs": [
+   ""
+  ],
+  "has_metadata": false
+ }
+]

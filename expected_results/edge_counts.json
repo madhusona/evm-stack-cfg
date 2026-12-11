@@ -1,0 +1,107 @@
+{
+ "results/cfg/backward_L5": {
+  "jump": 581,
+  "cond_true": 1777,
+  "cond_false": 1777,
+  "fallthrough": 229,
+  "terminal": 1803,
+  "contracts": 273,
+  "blocks": 4875,
+  "unresolved": 485,
+  "jump_sites": 2843,
+  "contracts_with_unresolved": 273,
+  "site_states": {
+   "resolved": 2358,
+   "partially_resolved": 0,
+   "unresolved": 485,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 0,
+  "blocks_with_several_entry_heights": 0
+ },
+ "results/cfg/backward_L10": {
+  "jump": 581,
+  "cond_true": 1777,
+  "cond_false": 1777,
+  "fallthrough": 229,
+  "terminal": 1803,
+  "contracts": 273,
+  "blocks": 4875,
+  "unresolved": 485,
+  "jump_sites": 2843,
+  "contracts_with_unresolved": 273,
+  "site_states": {
+   "resolved": 2358,
+   "partially_resolved": 0,
+   "unresolved": 485,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 0,
+  "blocks_with_several_entry_heights": 0
+ },
+ "results/cfg/backward_L20": {
+  "jump": 581,
+  "cond_true": 1777,
+  "cond_false": 1777,
+  "fallthrough": 229,
+  "terminal": 1803,
+  "contracts": 273,
+  "blocks": 4875,
+  "unresolved": 485,
+  "jump_sites": 2843,
+  "contracts_with_unresolved": 273,
+  "site_states": {
+   "resolved": 2358,
+   "partially_resolved": 0,
+   "unresolved": 485,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 0,
+  "blocks_with_several_entry_heights": 0
+ },
+ "results/cfg/stack": {
+  "jump": 1066,
+  "cond_true": 1777,
+  "cond_false": 1777,
+  "fallthrough": 229,
+  "terminal": 1803,
+  "contracts": 273,
+  "blocks": 4875,
+  "unresolved": 0,
+  "jump_sites": 2843,
+  "contracts_with_unresolved": 0,
+  "site_states": {
+   "resolved": 2843,
+   "partially_resolved": 0,
+   "unresolved": 0,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 19,
+  "blocks_with_several_entry_heights": 281
+ },
+ "results/cfg/stackset": {
+  "jump": 1066,
+  "cond_true": 1777,
+  "cond_false": 1777,
+  "fallthrough": 229,
+  "terminal": 1803,
+  "contracts": 273,
+  "blocks": 4875,
+  "unresolved": 0,
+  "jump_sites": 2843,
+  "contracts_with_unresolved": 0,
+  "site_states": {
+   "resolved": 2843,
+   "partially_resolved": 0,
+   "unresolved": 0,
+   "not_reached": 0
+  },
+  "contracts_possibly_incomplete": 0,
+  "constant_condition_jumpi": 19,
+  "blocks_with_several_entry_heights": 281
+ }
+}

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# generated outputs (rebuild with run_all.sh)
+results/
+phase3_results/
+.phase3_tools/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

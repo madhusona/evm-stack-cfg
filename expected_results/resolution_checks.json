@@ -1,0 +1,31 @@
+{
+ "metadata": {
+  "contracts": 273,
+  "with_metadata_record": 273,
+  "blocks_with_metadata": 5344,
+  "blocks_stripped": 4875,
+  "stack_unresolved_with_metadata": 0,
+  "stack_unresolved_inside_metadata": 0,
+  "stack_unresolved_stripped": 0,
+  "backward_unresolved_with_metadata": 511,
+  "backward_unresolved_inside_metadata": 26,
+  "backward_unresolved_stripped": 485,
+  "stack_sites_inside_metadata_not_reached": 26,
+  "backward_sites_inside_metadata_unresolved": 26,
+  "contracts_with_jump_sites_inside_metadata": 21
+ },
+ "backward_misses": {
+  "unresolved_JUMP": 485,
+  "targets_per_site_1": 485,
+  "target_pushed_in_other_block": 485
+ },
+ "return_provenance": {
+  "targets": 485,
+  "origins_per_target_1": 485,
+  "push_is_PUSH": 485,
+  "push_in_other_block": 485,
+  "pushed_before_a_call_jump_elsewhere": 483,
+  "call_jump_after_0_fallthrough_blocks": 483,
+  "pushed_before_a_loop_continuation": 2
+ }
+}

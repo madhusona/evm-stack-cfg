@@ -1,0 +1,20 @@
+repo,file,contract,reason
+openzeppelin,contracts/utils/cryptography/verifiers/ERC7913P256Verifier.sol,ERC7913P256Verifier,compile error (off): Compiler error (/solidity/libsolidity/codegen/ContractCompiler.cpp:924):Stack too deep. Try compiling with `--via-ir` (c
+openzeppelin,contracts/mocks/ERC165/ERC165MissingData.sol,ERC165MissingData,runtime code under 200 bytes (192)
+openzeppelin,contracts/mocks/ERC165/ERC165NotSupported.sol,ERC165NotSupported,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/proxy/BadBeacon.sol,BadBeaconNoImpl,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/InitializableMock.sol,DisableBad1,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/ConstructorMock.sol,ConstructorMock,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/proxy/BadBeacon.sol,BadBeaconNotContract,runtime code under 200 bytes (159)
+openzeppelin,contracts/mocks/InitializableMock.sol,DisableOld,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/ArraysMock.sol,BytesArraysMock,same runtime code as an accepted contract
+openzeppelin,contracts/mocks/UpgradeableBeaconMock.sol,UpgradeableBeaconMock,runtime code under 200 bytes (187)
+openzeppelin,contracts/proxy/ERC1967/ERC1967Proxy.sol,ERC1967Proxy,runtime code under 200 bytes (159)
+openzeppelin,contracts/mocks/InitializableMock.sol,DisableOk,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/token/ERC20ExcessDecimalsMock.sol,ERC20ExcessDecimalsMock,runtime code under 200 bytes (153)
+openzeppelin,contracts/mocks/InitializableMock.sol,DisableNew,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/account/utils/ERC7579UtilsMock.sol,ERC7579UtilsGlobalMock,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/ERC165/ERC165InterfacesSupported.sol,SupportsInterfaceWithLookupMock,same runtime code as an accepted contract
+openzeppelin,contracts/mocks/docs/access-control/AccessControlERC20MintOnlyRole.sol,AccessControlERC20Mint,same runtime code as an accepted contract
+openzeppelin,contracts/mocks/InitializableMock.sol,DisableBad2,runtime code under 200 bytes (9)
+openzeppelin,contracts/mocks/Stateless.sol,Dummy1234,runtime code under 200 bytes (9)

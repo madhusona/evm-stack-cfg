@@ -1,0 +1,25 @@
+{
+ "contracts": 273,
+ "excluded": 6,
+ "kept": 267,
+ "kept_positive": 70,
+ "distinct_stripped_bytecodes_all": 236,
+ "duplicate_groups_all": 27,
+ "contracts_in_duplicate_groups_all": 64,
+ "e1_groups": 234,
+ "e2_contracts": 234,
+ "e2_positive": 58,
+ "e3_families": 169,
+ "e3_largest_family": 9,
+ "e3_families_with_both_labels": 20,
+ "e3_links_added_by_rule": {
+  "identical_bytecode": 33,
+  "identical_opcodes_ignoring_push_values": 9,
+  "identical_model_input": 3,
+  "opcode_5gram_jaccard_ge_0.9": 25,
+  "source_token_jaccard_ge_0.9": 28
+ },
+ "jaccard_threshold": 0.9,
+ "ngram": 5,
+ "folds_generated_with_scikit_learn": "1.9.1"
+}
